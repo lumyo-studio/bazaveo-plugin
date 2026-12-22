@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "bazaveo": { "type": "http", "url": "https://bazaveo.com/mcp" }
+  }
+}

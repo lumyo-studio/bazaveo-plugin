@@ -1,0 +1,11 @@
+{
+  "name": "bazaveo",
+  "version": "1.0.0",
+  "description": "Gift ideas and buying advice for everyday products: the flaw the photo hides, with its source, comparisons by use, and what to check before buying. Product sheets in French, for shoppers in France. No prices.",
+  "author": { "name": "Lumyo Studio", "url": "https://lumyostudio.com" },
+  "homepage": "https://bazaveo.com/connecter-claude/",
+  "privacyPolicyUrl": "https://bazaveo.com/en/privacy/",
+  "repository": "https://github.com/lucas77090/bazaveo-plugin",
+  "license": "MIT",
+  "keywords": ["gift-ideas", "shopping", "product-comparison", "reviews", "toys", "headphones", "france", "cadeau"]
+}
