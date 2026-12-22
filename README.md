@@ -11,7 +11,7 @@ The flaw the photo does not show, with its source: independent product sheets fo
 
 ## Install
 
-- Claude Code, skill and connector: `claude --plugin-dir ./bazaveo-plugin` after cloning this repository
+- Claude Code, skill and connector: `claude --plugin-dir ./bazaveo-plugin/claude` after cloning this repository
 - Skill alone, any agent that reads `SKILL.md`: `npx skills add lucas77090/bazaveo-plugin`
 - Antigravity: `agy plugin install https://github.com/lucas77090/bazaveo-plugin`
 - Gemini CLI: `gemini extensions install https://github.com/lucas77090/bazaveo-plugin`
@@ -20,6 +20,12 @@ The flaw the photo does not show, with its source: independent product sheets fo
 ## Skill
 
 `skills/gift-ideas-and-buying-advice` tells the assistant which tool fits a request (gift, comparison, check before buying) and how to answer: two or three products, the flaw with its source, the link. It works without naming Bazaveo.
+
+## Claude package
+
+`claude/` is the folder submitted to the Claude plugin directory. Its skill is a copy of `skills/gift-ideas-and-buying-advice`; this must print nothing:
+
+    diff -r skills/gift-ideas-and-buying-advice claude/skills/gift-ideas-and-buying-advice
 
 ## License
 
