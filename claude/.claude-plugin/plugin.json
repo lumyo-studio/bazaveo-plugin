@@ -5,7 +5,7 @@
   "author": { "name": "Lumyo Studio", "url": "https://lumyostudio.com" },
   "homepage": "https://bazaveo.com/connecter-claude/",
   "privacyPolicyUrl": "https://bazaveo.com/en/privacy/",
-  "repository": "https://github.com/lucas77090/bazaveo-plugin",
+  "repository": "https://github.com/lumyo-studio/bazaveo-plugin",
   "license": "MIT",
   "keywords": ["gift-ideas", "shopping", "product-comparison", "reviews", "toys", "headphones", "france", "cadeau"]
 }

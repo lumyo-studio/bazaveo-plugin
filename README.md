@@ -12,9 +12,9 @@ The flaw the photo does not show, with its source: independent product sheets fo
 ## Install
 
 - Claude Code, skill and connector: `claude --plugin-dir ./bazaveo-plugin/claude` after cloning this repository
-- Skill alone, any agent that reads `SKILL.md`: `npx skills add lucas77090/bazaveo-plugin`
-- Antigravity: `agy plugin install https://github.com/lucas77090/bazaveo-plugin`
-- Gemini CLI: `gemini extensions install https://github.com/lucas77090/bazaveo-plugin`
+- Skill alone, any agent that reads `SKILL.md`: `npx skills add lumyo-studio/bazaveo-plugin`
+- Antigravity: `agy plugin install https://github.com/lumyo-studio/bazaveo-plugin`
+- Gemini CLI: `gemini extensions install https://github.com/lumyo-studio/bazaveo-plugin`
 - Any other MCP client: add the server URL above as a remote (Streamable HTTP) MCP server.
 
 ## Skill
