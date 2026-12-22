@@ -49,7 +49,7 @@
               "description": "What sells in France: only products with a recorded sales signal, each with its dated signal.",
               "prompt": "Which toys are really selling in France right now?",
               "tools_triggered": "lister_ventes_en_france",
-              "expected_behavior": "Lists Bazaveo toys and games with their dated sales signal (for example \"4e jouet le plus vendu sur Amazon le 15/11\" for the Rumi KPop Demon Hunters doll), what tests or buyers say and the flaw, each with a link to its bazaveo.com sheet. No price is shown."
+              "expected_behavior": "Lists Bazaveo toys and games for which a sale was recorded in France, most recent first, each with its dated signal (for example purchases over the last month shown on the seller's page, with the date it was read), the flaw and a link to its bazaveo.com sheet. The products change as new sales are recorded. No price is shown."
             },
             {
               "description": "Check before buying: points grouped by theme, each with its source.",
@@ -67,7 +67,7 @@
               "description": "Gift idea from an age, with the flaw to know.",
               "prompt": "Give me three gift ideas for an 8-year-old, with the downside of each.",
               "tools_triggered": "proposer_cadeaux",
-              "expected_behavior": "Returns three products suited to age 8 (for example Flip 7, Speedbac, the Rumi doll), each with what tests or buyers say, its sales signal when one was recorded, and its flaw (for example \"Mira et Zoey sont vendues à part\" for Rumi), and a link to its sheet. No price."
+              "expected_behavior": "Returns three products whose sheet fits age 8, each with its flaw, its dated sales signal when one was recorded, what tests or buyers say when the sheet has it, and a link to its sheet. The three products change as new sales are recorded. No price."
             },
             {
               "description": "The flaw the photo does not show, for a named product.",
