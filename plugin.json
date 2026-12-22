@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "bazaveo",
   "displayName": "Bazaveo",
-  "version": "1.0.0",
-  "description": "Products that sell in France: search, gift ideas by age, compare two or three products, product pages and the current selection. No prices.",
+  "version": "1.0.1",
+  "description": "The flaw the photo does not show, with its source: independent product sheets for shoppers in France, gift ideas by age, comparisons, a check-before-you-buy list, and dated sales signals when one was recorded. No prices.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Give me a gift idea for an 8-year-old.",

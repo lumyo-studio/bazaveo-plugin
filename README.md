@@ -1,10 +1,10 @@
 # Bazaveo
 
-Products that sell in France: search, gift ideas by age, compare two or three products, product pages and the current selection. No prices.
+The flaw the photo does not show, with its source: independent product sheets for shoppers in France, gift ideas by age, comparisons, a check-before-you-buy list, and dated sales signals when one was recorded. No prices.
 
 - Server: `https://bazaveo.com/mcp` (remote HTTPS, Streamable HTTP)
 - 8 read-only tools: `chercher_produits`, `proposer_cadeaux`, `lister_ventes_en_france`, `comparer_produits` (verdict for a stated use), `verifier_avant_achat`, `lire_fiche_produit`, `lister_selection`, `lister_rayons`.
-- Every answer carries Bazaveo's own data: dated sales signal in France, buyer review summary, the flaw the photo does not show and its source.
+- Every answer carries Bazaveo's own data: the flaw the photo does not show and its source, what cited independent tests or buyers say, and a dated sales signal when one was recorded. A rise in searches is shown as interest, never as sales.
 - No account and no key.
 - Documentation: https://bazaveo.com/connecter-claude/
 - Publisher: Lumyo Studio, https://bazaveo.com
@@ -19,6 +19,6 @@ Products that sell in France: search, gift ideas by age, compare two or three pr
 
 `openai/` holds the Agent Plugins package submitted in the OpenAI Platform dashboard: `plugin.json` (listing, 5 positive and 3 negative review cases, release notes), `mcp.json`, the onboarding skill and the icon. Build the ZIP from inside the folder so `plugin.json` sits at the ZIP root:
 
-    cd openai && zip -r ../bazaveo-openai-1.1.0.zip plugin.json mcp.json skills assets
+    cd openai && zip -r ../bazaveo-openai-1.1.1.zip plugin.json mcp.json skills assets
 
 The demo video URL and reviewer details are entered in the dashboard, not in the package.

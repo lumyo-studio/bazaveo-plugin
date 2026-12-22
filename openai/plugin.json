@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "bazaveo",
-  "version": "1.1.0",
-  "description": "What really sells in France: dated sales signals, buyer review summaries and the flaw the photo does not show, with gift ideas by age, comparisons by intended use and a check-before-you-buy list. No prices.",
+  "version": "1.1.1",
+  "description": "The flaw the photo does not show, with its source: product sheets for shoppers in France, gift ideas by age, comparisons by intended use, a check-before-you-buy list, and dated sales signals when one was recorded. No prices.",
   "author": {
     "name": "Lumyo Studio",
     "email": "contact@bazaveo.com",
@@ -16,13 +16,13 @@
     "com.openai": {
       "interface": {
         "displayName": "Bazaveo",
-        "shortDescription": "What really sells in France",
-        "longDescription": "Bazaveo is an independent selection of products that really sell in France, built from data a web search does not give together: for each product, a dated sales signal in France (bestseller rank, search interest), a summary of what buyers say, and the flaw the photo does not show, with its source (buyer reviews or a cited independent test).\n\nWith Bazaveo you can:\n- see what is selling right now in France, by aisle or audience, each product with its dated sales signal;\n- get gift ideas for a given age;\n- compare two or three products and, if you say what it is for (the beach, a plane, an 8-year-old), get a verdict for that use drawn only from the product sheets, with each product's assets and limits;\n- get a check-before-you-buy list for a product: what is sold separately, compatibility, the right version, age, battery, size, sturdiness, each point with its source;\n- read the full product sheet.\n\nIntended for shoppers in France and French-speaking countries looking for a gift or a reliable product. Limitations: Bazaveo shows no price and takes no order; it links to its own product sheets. The catalogue is curated (toys and games, tech, home, beauty) rather than exhaustive, and product sheets are written in French. No account is needed and no personal data is requested.",
+        "shortDescription": "The flaw the photo hides",
+        "longDescription": "Bazaveo is an independent selection of products for shoppers in France, built from data a web search does not give together: for each product, the flaw the photo does not show, with its source, and what cited independent tests or buyers say. When a sale was recorded (bestseller rank, monthly purchases, published figures), the sheet carries a dated sales signal; a rise in searches is labelled as interest, not sales.\n\nWith Bazaveo you can:\n- see what is selling right now in France, by aisle or audience, each product with its dated sales signal;\n- get gift ideas for a given age;\n- compare two or three products and, if you say what it is for (the beach, a plane, an 8-year-old), get a verdict for that use drawn only from the product sheets, with each product's assets and limits;\n- get a check-before-you-buy list for a product: what is sold separately, compatibility, the right version, age, battery, size, sturdiness, each point with its source;\n- read the full product sheet.\n\nIntended for shoppers in France and French-speaking countries looking for a gift or a reliable product. Limitations: Bazaveo shows no price and takes no order; it links to its own product sheets. The catalogue is curated (toys and games, tech, home, beauty) rather than exhaustive, and product sheets are written in French. No account is needed and no personal data is requested.",
         "developerName": "Lumyo Studio",
         "category": "Other",
         "capabilities": [
           "What sells in France, with dated sales signals",
-          "Buyer review summaries",
+          "What cited tests or buyers say",
           "The flaw the photo does not show",
           "Gift ideas by age",
           "Compare products for a given use",
@@ -49,31 +49,31 @@
               "description": "What sells in France: only products with a recorded sales signal, each with its dated signal.",
               "prompt": "Which toys are really selling in France right now?",
               "tools_triggered": "lister_ventes_en_france",
-              "expected_behavior": "Lists Bazaveo toys and games with their dated sales signal (for example \"4e jouet le plus vendu sur Amazon le 15/11\" for the Rumi KPop Demon Hunters doll), a buyer review summary and the flaw, each with a link to its bazaveo.com sheet. No price is shown."
+              "expected_behavior": "Lists Bazaveo toys and games with their dated sales signal (for example \"4e jouet le plus vendu sur Amazon le 15/11\" for the Rumi KPop Demon Hunters doll), what tests or buyers say and the flaw, each with a link to its bazaveo.com sheet. No price is shown."
             },
             {
               "description": "Check before buying: points grouped by theme, each with its source.",
               "prompt": "I'm about to buy an Apple AirTag. What should I check first?",
               "tools_triggered": "chercher_produits, verifier_avant_achat",
-              "expected_behavior": "Finds the AirTag (2nd generation) and returns its check list: it is set up with an iPhone or iPad and is not the right choice with an Android phone (compatibility, source: buyer reviews), plus its dated sales signal and the link to the Bazaveo sheet."
+              "expected_behavior": "Finds the AirTag (2nd generation) and returns its check list: it is set up with an iPhone or iPad and is not the right choice with an Android phone (compatibility, with its source), plus its dated sales signal and the link to the Bazaveo sheet."
             },
             {
               "description": "Compare for a given use: the age on each sheet settles it.",
               "prompt": "Mouton Mouton or Speedbac: which board game for an 8-year-old?",
               "tools_triggered": "chercher_produits, comparer_produits",
-              "expected_behavior": "Compares the two games with usage \"for an 8-year-old\": verdict Speedbac, because Mouton Mouton is recommended from 12; shows each game's assets and limits for that use, sales signal and buyer summary, with links. No price."
+              "expected_behavior": "Compares the two games with usage \"for an 8-year-old\": verdict Speedbac, because Mouton Mouton is recommended from 12; shows each game's assets and limits for that use, sales signal and what tests or buyers say, with links. No price."
             },
             {
               "description": "Gift idea from an age, with the flaw to know.",
               "prompt": "Give me three gift ideas for an 8-year-old, with the downside of each.",
               "tools_triggered": "proposer_cadeaux",
-              "expected_behavior": "Returns three products suited to age 8 (for example Flip 7, Speedbac, the Rumi doll), each with its buyer summary, sales signal and flaw (for example \"Mira et Zoey sont vendues à part\" for Rumi), and a link to its sheet. No price."
+              "expected_behavior": "Returns three products suited to age 8 (for example Flip 7, Speedbac, the Rumi doll), each with what tests or buyers say, its sales signal when one was recorded, and its flaw (for example \"Mira et Zoey sont vendues à part\" for Rumi), and a link to its sheet. No price."
             },
             {
               "description": "The flaw the photo does not show, for a named product.",
               "prompt": "What flaw can't I see on the photo of the LEGO Speed Champions Ferrari SF-24?",
               "tools_triggered": "chercher_produits, verifier_avant_achat",
-              "expected_behavior": "Says that buyers are divided on sturdiness: the front wing comes off easily when children play with the car; adds the recommended age (from 10) and the dated sales signal, with the Bazaveo link."
+              "expected_behavior": "Says that the set has many stickers (38 according to the Brickset review) and that the orange and white side stripes are hard to place evenly (Brick Fanatics); adds the recommended age (from 10) and the dated sales signal, with the Bazaveo link."
             }
           ],
           "negative": [
@@ -97,11 +97,11 @@
       },
       "publication": {
         "countries": ["FR", "BE", "CH", "LU"],
-        "release_notes": "1.1.0: every answer now carries Bazaveo's own data (dated sales signal in France, buyer review summary, the flaw the photo does not show and its source); new tools lister_ventes_en_france (what really sells in France) and verifier_avant_achat (check before you buy); comparer_produits gives a verdict for a stated use, including age; privacy policy covers the MCP server; terms of service and support page added.",
+        "release_notes": "1.1.1: a sheet says a product sells only when a sale was recorded, and rising searches are labelled as interest; 11 sheets now rely on cited independent tests instead of buyer reviews; every point names its own source. 1.1.0: every answer now carries Bazaveo's own data (dated sales signal in France, buyer review summary, the flaw the photo does not show and its source); new tools lister_ventes_en_france (what really sells in France) and verifier_avant_achat (check before you buy); comparer_produits gives a verdict for a stated use, including age; privacy policy covers the MCP server; terms of service and support page added.",
         "translations": {
           "fr-FR": {
-            "subtitle": "Ce qui se vend en France",
-            "description": "Bazaveo est une sélection indépendante de produits qui se vendent vraiment en France. Pour chaque produit : un signal de vente daté en France (classement des ventes, recherches), le résumé de ce qu'en disent les acheteurs, et le défaut que la photo ne montre pas, avec sa source (avis des acheteurs ou test indépendant cité).\n\nAvec Bazaveo, tu peux :\n- voir ce qui se vend en ce moment en France, par rayon ou par public ;\n- trouver une idée de cadeau pour un âge donné ;\n- comparer deux ou trois produits et, si tu dis pour quoi faire (la plage, l'avion, un enfant de 8 ans), savoir lequel convient le mieux d'après les fiches ;\n- obtenir la liste de ce qu'il faut vérifier avant d'acheter : vendu à part, compatibilité, bonne version, âge, autonomie, taille, solidité ;\n- lire la fiche complète.\n\nLimites : Bazaveo n'affiche aucun prix et ne prend aucune commande ; il renvoie vers ses propres fiches. La sélection (jouets et jeux, tech, maison, beauté) est choisie, pas exhaustive. Aucun compte, aucune donnée personnelle demandée."
+            "subtitle": "Le défaut que la photo cache",
+            "description": "Bazaveo est une sélection indépendante de produits pour ceux qui achètent en France. Pour chaque produit : le défaut que la photo ne montre pas, avec sa source, et ce qu'en disent des tests cités ou les acheteurs. Quand une vente a été relevée, la fiche donne un signal daté ; une hausse de recherches est présentée comme un intérêt, pas une vente.\n\nAvec Bazaveo, tu peux :\n- voir les ventes relevées en France, avec leur date, par rayon ou par public ;\n- trouver une idée de cadeau pour un âge donné ;\n- comparer deux ou trois produits et, si tu dis pour quoi faire (la plage, l'avion, un enfant de 8 ans), savoir lequel convient le mieux d'après les fiches ;\n- obtenir la liste de ce qu'il faut vérifier avant d'acheter : vendu à part, compatibilité, bonne version, âge, autonomie, taille, solidité ;\n- lire la fiche complète.\n\nLimites : Bazaveo n'affiche aucun prix et ne prend aucune commande ; il renvoie vers ses propres fiches. La sélection (jouets et jeux, tech, maison, beauté) est choisie, pas exhaustive. Aucun compte, aucune donnée personnelle demandée."
           }
         }
       }
