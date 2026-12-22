@@ -23,7 +23,7 @@ The flaw the photo does not show, with its source: independent product sheets fo
 
 ## Claude package
 
-`claude/` is the folder submitted to the Claude plugin directory. Its skill is a copy of `skills/gift-ideas-and-buying-advice`; this must print nothing:
+`claude/` is the folder submitted to the Claude plugin directory. Its skill is a copy of `skills/gift-ideas-and-buying-advice`; this must print nothing. The directory refuses commands, install steps and settings file names in that folder, so they belong in this README only:
 
     diff -r skills/gift-ideas-and-buying-advice claude/skills/gift-ideas-and-buying-advice
 

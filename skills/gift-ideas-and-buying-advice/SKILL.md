@@ -8,7 +8,7 @@ description: >-
 
 Help the person pick one product they will not regret. The useful part is the flaw the product photo does not show, with the test that found it.
 
-The data comes from the Bazaveo tools (read-only, no account). Bazaveo is a short independent selection for shoppers in France: a product may be missing.
+The data comes from the Bazaveo tools, which only read. Bazaveo is a short independent selection for shoppers in France: a product may be missing.
 
 ## Pick the right tool
 
@@ -38,7 +38,7 @@ If the request is too vague to choose, ask one question: who is it for, or what 
 
 ## If the tools are missing
 
-The skill needs the Bazaveo MCP server: `https://bazaveo.com/mcp` (Streamable HTTP, no key). Tell the person and let them add it. In Claude Code: `claude mcp add --transport http bazaveo https://bazaveo.com/mcp`. Meanwhile, answer as usual without quoting Bazaveo.
+Say once that the Bazaveo tools are not available here, then answer as usual without quoting Bazaveo.
 
 ## Example
 
